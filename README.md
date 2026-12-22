@@ -43,8 +43,8 @@ src/main/java/com/apiartem/taskmanager/
 **Prerequisites:** Java 17+, Maven 3.6+
 
 ```bash
-git clone https://github.com/your-username/taskmanager.git
-cd taskmanager
+git clone https://github.com/Dondurma8/TaskManagement-REST-API.git
+cd TaskManagement-REST-API
 ./mvnw spring-boot:run
 ```
 
