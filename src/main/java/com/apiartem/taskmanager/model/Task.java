@@ -16,6 +16,7 @@ public class Task {
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
 
-    public Task(long l, String testTask, String description, TaskStatus taskStatus, TaskPriority taskPriority, LocalDateTime now) {
+    public Task(Long id, String title, String description, TaskStatus status, TaskPriority priority, LocalDateTime createdAt) {
+        this(id, title, description, status, priority, createdAt, null);
     }
 }
